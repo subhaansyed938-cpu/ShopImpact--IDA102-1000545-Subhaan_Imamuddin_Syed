@@ -737,7 +737,16 @@ if st.session_state.theme_mode in ["dark", "system"]:
     .stApp { background-color: #0c120e !important; color: #f8fafc !important; }
     .welcome-feature-panel { background: #13271c; color: #f8fafc; }
     .welcome-feature-panel strong { color: #34d399 !important; }
-    h1, h2, h3, h4, h5, p, span, label { color: #f8fafc !important; }
+    h1, h2, h3, h4, h5, h6,
+    .stMarkdown h1, .stMarkdown h2, .stMarkdown h3, .stMarkdown h4,
+    [data-testid="stMarkdownContainer"] h1,
+    [data-testid="stMarkdownContainer"] h2,
+    [data-testid="stMarkdownContainer"] h3,
+    [data-testid="stMarkdownContainer"] h4,
+    [data-testid="stMarkdownContainer"] h5,
+    [data-testid="stMarkdownContainer"] h6,
+    [data-testid="stSubheader"] *,
+    p, span, label { color: #f8fafc !important; }
     [data-testid="stSidebar"] { background-color: #080d0a !important; border-right: 1.5px solid #1e2d22 !important; }
     [data-testid="stSidebar"] * { color: #f8fafc !important; }
     .tip-box { background: linear-gradient(135deg, #13271c, #162a1e) !important; border: 1.5px solid #34d399 !important; border-radius: 14px; padding: 1.1rem 1.3rem; color: #f8fafc !important; margin: 0.8rem 0; box-shadow: 0 4px 14px rgba(0,0,0,0.3); }
@@ -759,7 +768,16 @@ else:
     .stApp { background-color: #fcfbf9 !important; color: #0f172a !important; }
     .welcome-feature-panel { background: #f0fdf4; color: #14532d; }
     .welcome-feature-panel strong { color: #047857 !important; }
-    h1, h2, h3, h4, h5, p, span, label { color: #0f172a !important; }
+    h1, h2, h3, h4, h5, h6,
+    .stMarkdown h1, .stMarkdown h2, .stMarkdown h3, .stMarkdown h4,
+    [data-testid="stMarkdownContainer"] h1,
+    [data-testid="stMarkdownContainer"] h2,
+    [data-testid="stMarkdownContainer"] h3,
+    [data-testid="stMarkdownContainer"] h4,
+    [data-testid="stMarkdownContainer"] h5,
+    [data-testid="stMarkdownContainer"] h6,
+    [data-testid="stSubheader"] *,
+    p, span, label { color: #0f172a !important; }
     [data-testid="stSidebar"] { background-color: #f4f1eb !important; border-right: 1.5px solid #e5dfd5 !important; }
     [data-testid="stSidebar"] * { color: #0f172a !important; }
     .tip-box { background: linear-gradient(135deg, #f0fdf4, #ecfdf5) !important; border: 1.5px solid #86efac !important; border-radius: 14px; padding: 1.1rem 1.3rem; color: #14532d !important; margin: 0.8rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.04); }
@@ -901,6 +919,7 @@ else:
     # VIEW: 📊 DASHBOARD
     # --------------------------------------------------------------------------
     if st.session_state.nav_view == "📊 Dashboard":
+        st.markdown(f"## Welcome, {html.escape(st.session_state.user_name)}")
         st.markdown("### ✨ A Little Green Inspiration")
         quote_text = html.escape(SUSTAINABILITY_QUOTES[st.session_state.quote_index])
         q_col, refresh_col = st.columns([9, 1])
