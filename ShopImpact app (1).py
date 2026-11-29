@@ -706,7 +706,7 @@ if "onboarded" not in st.session_state:
     else:
         st.session_state.onboarded = False
 
-if "user_name" not in st.session_state: st.session_state.user_name = "Parth Gajera"
+if "user_name" not in st.session_state: st.session_state.user_name = "Subhaan Syed"
 if "user_mascot" not in st.session_state: st.session_state.user_mascot = "Pip the Forest Fox 🦊"
 if "carbon_budget" not in st.session_state: st.session_state.carbon_budget = 150
 if "recent_art" not in st.session_state: st.session_state.recent_art = None
@@ -1282,6 +1282,6 @@ st.divider()
 render_html("""
 <div style="text-align: center; color: #94a3b8; font-size: 0.8rem; padding: 0.8rem 0;">
     <strong>ShopImpact Conscious Shopping Dashboard</strong> • IDAI 102: Python Programming<br>
-    Candidate: <strong>Parth Pravinbhai Gajera</strong> (ID: <code>1000544</code>) • CRS: Artificial Intelligence
+    Candidate: <strong>Subhaan Imamuddin Syed</strong> (ID: <code>1000545</code>) • CRS: Artificial Intelligence
 </div>
 """)
