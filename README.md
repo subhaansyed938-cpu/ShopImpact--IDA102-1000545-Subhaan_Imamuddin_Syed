@@ -24,8 +24,7 @@ By combining interactive dashboards, real-time calculations, engaging visuals an
 
 **Client Enterprise:** ShopImpact Ltd. | Python Product Design Team
 
-**Live Web Application Link:** [https://shopimpact--ida102-1000545-subhaanimamuddinsyed-mtb73jxtlrqqmc.streamlit.app/](https://shopimpact--ida102-1000545-subhaanimamuddinsyed-mtb73jxtlrqqmc.streamlit.app/)
-
+**Live Web Application Link:** [https://shopimpact--ida102-1000545-subhaanimamuddinsyed-k9c3utdlttzwxd.streamlit.app/](https://shopimpact--ida102-1000545-subhaanimamuddinsyed-k9c3utdlttzwxd.streamlit.app/)
 **GitHub Repository:**[https://github.com/subhaansyed938-cpu/ShopImpact--IDA102-1000545-Subhaan_Imamuddin_Syed](https://github.com/subhaansyed938-cpu/ShopImpact--IDA102-1000545-Subhaan_Imamuddin_Syed)
 
 ---
